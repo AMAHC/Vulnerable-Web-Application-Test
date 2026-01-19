@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>게시글 - MID-TEST</title>
+    <link rel="stylesheet" href="/static/css/style.css">
+    <link rel="stylesheet" href="/static/css/post-detail.css">
+</head>
+<body>
+    <!-- 상단 네비게이션 -->
+    <nav>
+        <div class="nav-container">
+            <a href="/" class="logo">MID-TEST</a>
+            <div class="nav-buttons"></div>
+        </div>
+    </nav>
+
+    <!-- 게시글 상세 -->
+    <div class="main-content">
+        <div class="post-detail-container">
+            <div class="post-header">
+                <h2 id="post-title"></h2>
+                <div class="post-info">
+                    <span class="post-author" id="post-author"></span>
+                    <span class="post-date" id="post-date"></span>
+                    <span class="post-views" id="post-views"></span>
+                </div>
+            </div>
+
+            <div class="post-content" id="post-content">
+                <!-- 게시글 내용 -->
+            </div>
+
+            <div class="post-actions">
+                <button class="btn-secondary" onclick="goToList()">목록</button>
+                <div class="post-actions-right" id="post-actions-right">
+                    <!-- 작성자만 보이는 수정/삭제 버튼 -->
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- 푸터 -->
+    <footer>
+        <p>&copy; 2025 MID-TEST. Educational purposes only.</p>
+    </footer>
+
+    <script src="/static/js/main.js"></script>
+    <script src="/static/js/post-detail.js"></script>
+</body>
+</html>

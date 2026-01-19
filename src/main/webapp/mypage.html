@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>마이페이지 - MID-TEST</title>
+    <link rel="stylesheet" href="/static/css/style.css">
+    <link rel="stylesheet" href="/static/css/mypage.css">
+</head>
+<body>
+<!-- 상단 네비게이션 (index.html과 동일) -->
+<nav>
+    <div class="nav-container">
+        <a href="/" class="logo">MID-TEST</a>
+        <div class="nav-buttons"></div>
+    </div>
+</nav>
+
+<!-- 마이페이지 컨텐츠 -->
+<div class="main-content">
+    <div class="mypage-container">
+        <h2>마이페이지</h2>
+
+        <!-- 프로필 이미지 영역 -->
+        <div class="profile-image-section">
+            <img id="profile-preview" src="/static/images/defaultUser.jpg" alt="프로필 이미지">
+        </div>
+
+        <!-- 사용자 정보 폼 -->
+        <form id="mypage-form">
+            <div class="form-group">
+                <label>아이디</label>
+                <input type="text" id="username" readonly>
+            </div>
+
+            <div class="form-group">
+                <label>새 비밀번호</label>
+                <input type="password" id="new-password" placeholder="새 비밀번호 입력">
+            </div>
+
+            <div class="form-group">
+                <label>비밀번호 확인</label>
+                <input type="password" id="confirm-password" placeholder="비밀번호 확인">
+                <span id="password-match-message" class="match-message"></span>
+            </div>
+
+            <div class="form-group">
+                <label>이름</label>
+                <input type="text" id="usname" readonly>
+            </div>
+
+            <div class="form-group">
+                <label>이메일</label>
+                <input type="email" id="email" readonly>
+            </div>
+
+            <button type="submit" class="submit-btn">수정</button>
+        </form>
+    </div>
+</div>
+
+<!-- 푸터 -->
+<footer>
+    <p>&copy; 2025 MID-TEST. Educational purposes only.</p>
+</footer>
+
+<script src="/static/js/main.js"></script>
+<script src="/static/js/mypage.js"></script>
+</body>
+</html>

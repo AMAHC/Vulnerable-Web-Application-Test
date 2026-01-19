@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Error - MID-TEST</title>
+    <link rel="stylesheet" href="/static/css/style.css">
+    <link rel="stylesheet" href="/static/css/error.css">
+</head>
+<body>
+<!-- 상단 네비게이션 -->
+<nav>
+    <div class="nav-container">
+        <a href="/" class="logo">MID-TEST</a>
+        <div class="nav-buttons"></div>
+    </div>
+</nav>
+
+<!-- 에러 컨텐츠 -->
+<div class="main-content">
+    <div class="error-container">
+        <div class="error-icon">
+            <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="12" cy="12" r="10" stroke="#ff6b6b" stroke-width="2"/>
+                <path d="M12 8V12" stroke="#ff6b6b" stroke-width="2" stroke-linecap="round"/>
+                <circle cx="12" cy="16" r="1" fill="#ff6b6b"/>
+            </svg>
+        </div>
+
+        <h1>Oops! Something went wrong</h1>
+        <p class="error-message">An error has occurred while processing your request.</p>
+
+        <div class="error-actions">
+            <a href="/" class="btn-primary">Go to Home</a>
+            <a href="javascript:history.back()" class="btn-secondary">Go Back</a>
+        </div>
+    </div>
+</div>
+
+<!-- 푸터 -->
+<footer>
+    <p>&copy; 2025 MID-TEST. Educational purposes only.</p>
+</footer>
+
+<script src="/static/js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About - MID-TEST</title>
+    <link rel="stylesheet" href="/static/css/style.css">
+    <link rel="stylesheet" href="/static/css/about.css">
+</head>
+<body>
+<!-- 상단 네비게이션 -->
+<nav>
+    <div class="nav-container">
+        <a href="/" class="logo">MID-TEST</a>
+        <div class="nav-buttons"></div>
+    </div>
+</nav>
+
+<!-- About 컨텐츠 -->
+<div class="main-content">
+    <div class="about-container">
+        <h2>About MID-TEST</h2>
+
+        <div class="about-content">
+            <!-- 이미지 영역 (왼쪽) -->
+            <div class="about-image">
+                <div class="greeting-overlay">
+                    Hi <span id="user-name">Guest</span>
+                </div>
+                <div class="image-wrapper">
+                    <img id="about-img" src="" alt="MID-TEST Platform">
+                </div>
+            </div>
+
+            <!-- 텍스트 영역 (오른쪽) -->
+            <div class="about-text">
+                <h3>Information Security Learning Platform</h3>
+                <p>
+                    MID-TEST is an educational web application designed for learning and practicing web security vulnerabilities in a safe, controlled environment.
+                </p>
+
+                <h3>Purpose</h3>
+                <p>
+                    This platform was created to help security enthusiasts, students, and professionals understand common web vulnerabilities through hands-on experience. By intentionally implementing security flaws, users can learn how attacks work and how to defend against them.
+                </p>
+
+                <h3>Technology Stack</h3>
+                <p>
+                    Built with Apache Tomcat 8.5, MySQL 8.0, Java Spring Framework, and MyBatis ORM.
+                </p>
+
+                <div class="warning">
+                    ⚠️ <strong>Warning:</strong> This platform is intentionally vulnerable and should only be used for educational purposes in isolated environments. Never deploy this in production or expose it to the internet.
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- 푸터 -->
+<footer>
+    <p>Contact: admin@vulnerable.com | &copy; 2025 MID-TEST. Educational purposes only.</p>
+</footer>
+
+<script src="/static/js/main.js"></script>
+<script src="/static/js/about.js"></script>
+</body>
+</html>

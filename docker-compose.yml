@@ -1,0 +1,42 @@
+version: '3.8'
+
+services:
+  mysql:
+    image: mysql:8.0
+    container_name: vulnerable-mysql
+    environment:
+      MYSQL_ROOT_PASSWORD: root
+      MYSQL_DATABASE: vulnerable_db
+      MYSQL_USER: webapp
+      MYSQL_PASSWORD: webapp123
+    ports:
+      - "3306:3306"
+    volumes:
+      - mysql-data:/var/lib/mysql
+      - ./init-db.sql:/docker-entrypoint-initdb.d/init.sql
+    networks:
+      - vulnerable-net
+    command: --default-authentication-plugin=mysql_native_password
+
+  webapp:
+    build: .
+    container_name: vulnerable-webapp
+    ports:
+      - "9878:8080"
+    depends_on:
+      - mysql
+    environment:
+      - DB_HOST=mysql
+      - DB_PORT=3306
+      - DB_NAME=vulnerable_db
+      - DB_USER=root
+      - DB_PASSWORD=root
+    networks:
+      - vulnerable-net
+
+networks:
+  vulnerable-net:
+    driver: bridge
+
+volumes:
+  mysql-data:
